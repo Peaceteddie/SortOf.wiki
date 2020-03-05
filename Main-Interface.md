@@ -1,4 +1,4 @@
-![Main UI](https://imgur.com/a/yYvTeA3)
+![](https://i.imgur.com/eBTqkvG.png)
 
 Top-Left button unsorts a previously sorted folder.
 
